@@ -1,5 +1,8 @@
 
-<img width="1153" height="163" alt="wiki title" src="https://github.com/user-attachments/assets/0b0012ac-accb-4d38-8f06-a849694d11fd" />
+<img width="500" height="75" alt="wiki title" src="https://github.com/user-attachments/assets/0b0012ac-accb-4d38-8f06-a849694d11fd" />
+
+***
+
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Quest Book Guide](Quest-Book-Guide)
