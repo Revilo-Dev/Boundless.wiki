@@ -7,3 +7,7 @@
 - [Commands](Commands)
 - [Operator Tools](Operator-Tools)
 - [Troubleshooting](Troubleshooting)
+
+***
+
+- [Discord](https://discord.gg/DARzByw6VW)
