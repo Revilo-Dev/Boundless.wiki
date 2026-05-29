@@ -1,8 +1,6 @@
 # Boundless Wiki
 
-Boundless is a questing mod for NeoForge built around data-driven quest packs, an in-game quest book, and optional in-game editing tools for operators.
-
-This wiki is focused on **how to use the mod in normal gameplay** first, then moves into pack management and admin tools.
+Boundless is a questing mod built around data-driven quest packs, an in-game quest book, and optional in-game editing tools for operators.
 
 ## Start Here
 
@@ -26,6 +24,4 @@ This wiki is focused on **how to use the mod in normal gameplay** first, then mo
 - Optional completion scroll flow
 - Data-driven quest packs from `config/boundless/questpacks/`
 
-## Version Note
-
-This wiki targets the current codebase in this repository and reflects the current **multi-JSON pack structure**.
+<img width="848" height="364" alt="Ad_ Boundless" src="https://github.com/user-attachments/assets/09f61541-d9ab-4490-8a0b-b227fdc57a04" />
